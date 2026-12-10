@@ -1,0 +1,6 @@
+{
+  "name": "Координаційний центр супроводу бою",
+  "description": "Програма обліку бойових вильотів з імпортом Excel, онлайн синхронізацією з Google Таблицями, журналом подій та автооновленням ПК-клієнта.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

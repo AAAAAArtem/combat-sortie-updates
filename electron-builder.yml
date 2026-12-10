@@ -41,5 +41,5 @@ nsis:
   include: build/installer.nsh
 publish:
   provider: generic
-  url: https://github.com/AAAAAArtem/combat-sortie-updates
+  url: https://github.com/AAAAAArtem/combat-sortie-updates/releases/latest/download/
   channel: latest

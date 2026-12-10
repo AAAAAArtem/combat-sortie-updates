@@ -67,7 +67,6 @@ if (hasTrustedSigning) {
   const overrideConfig = {
     extends: './electron-builder.yml',
     win: {
-      signingHashAlgorithms: ['sha256'],
       azureSignOptions: {
         endpoint: trustedEndpoint,
         codeSigningAccountName: trustedAccount,

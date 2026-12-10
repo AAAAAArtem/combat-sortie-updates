@@ -1,0 +1,183 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Oswald', 'Public Sans', sans-serif;
+    --font-sans: 'Public Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #161b20;
+    color: #e6ece2;
+    overflow-x: hidden;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Tactical metallic olive & slate surfaces matching command center blueprint */
+.tactical-panel {
+  background: linear-gradient(180deg, #354032 0%, #273025 100%);
+  border: 1px solid #485443;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.tactical-slate-panel {
+  background: linear-gradient(180deg, #252e38 0%, #1c242c 100%);
+  border: 1px solid #35414f;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.tactical-input {
+  background-color: #1f272d;
+  border: 1px solid #3c4854;
+  color: #e6ece2;
+}
+
+.tactical-input:focus {
+  outline: none;
+  border-color: #7c9059;
+  box-shadow: 0 0 0 2px rgba(124, 144, 89, 0.25);
+}
+
+.tactical-btn-olive {
+  background: linear-gradient(180deg, #5d6a45 0%, #444f32 100%);
+  border: 1px solid #758458;
+  color: #f3f7ee;
+}
+
+.tactical-btn-olive:hover:not(:disabled) {
+  background: linear-gradient(180deg, #69774e 0%, #4f5b3b 100%);
+}
+
+.tactical-btn-alert {
+  background: linear-gradient(180deg, #8b3434 0%, #682424 100%);
+  border: 1px solid #a84545;
+  color: #fff2f2;
+}
+
+.tactical-btn-alert:hover:not(:disabled) {
+  background: linear-gradient(180deg, #9d3c3c 0%, #782a2a 100%);
+}
+
+/* Official Google Sign-In Material Button Styling */
+.gsi-material-button {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  -webkit-appearance: none;
+  background-color: #ffffff;
+  background-image: none;
+  border: 1px solid #747775;
+  border-radius: 4px;
+  box-sizing: border-box;
+  color: #1f1f1f;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  height: 36px;
+  letter-spacing: 0.15px;
+  outline: none;
+  overflow: hidden;
+  padding: 0 12px;
+  position: relative;
+  text-align: center;
+  transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+  vertical-align: middle;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gsi-material-button:hover {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  background-color: #f8f9fa;
+}
+
+.gsi-material-button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.gsi-material-button .gsi-material-button-content-wrapper {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 8px;
+}
+
+.gsi-material-button .gsi-material-button-icon {
+  height: 18px;
+  width: 18px;
+  min-width: 18px;
+}
+
+/* Subtle tactical scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #171c22;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #36424d;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5a68;
+}
+
+/* Electron desktop window drag handle for frameless multi-monitor movement */
+.desktop-drag-region {
+  -webkit-app-region: drag;
+  app-region: drag;
+}
+
+.desktop-drag-region button,
+.desktop-drag-region a,
+.desktop-drag-region input,
+.desktop-drag-region select,
+.desktop-drag-region textarea,
+.desktop-drag-region [role="button"],
+.desktop-no-drag {
+  -webkit-app-region: no-drag;
+  app-region: no-drag;
+}
+
+@keyframes tactical-attn-blink {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(229, 180, 84, 0.2);
+    border-color: #c99b3b;
+  }
+  25%, 75% {
+    box-shadow: 0 0 0 4px rgba(240, 179, 66, 0.45), 0 0 14px rgba(240, 179, 66, 0.5);
+    border-color: #ffd36b;
+    filter: brightness(1.18);
+  }
+  50% {
+    box-shadow: 0 0 0 1px rgba(229, 180, 84, 0.2);
+    border-color: #9e7930;
+    filter: brightness(0.95);
+  }
+}
+
+.tactical-attn-blink {
+  animation: tactical-attn-blink 0.8s ease-in-out 3;
+}

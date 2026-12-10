@@ -20,4 +20,4 @@ vite.config.ts, tsconfig.json, electron/, build/installer.nsh), скрипти �
    - CombatSortieCenter-Setup-1.0.6.zip (портативний архів без інсталятора)
    - latest.yml (маніфест автооновлення)
 6. Для роботи автооновлення розмістіть .exe та latest.yml на вашому сервері оновлень:
-   https://github.com/AAAAAArtem/combat-sortie-updates/releases/latest/download/
+   https://github.com/AAAAAArtem/combat-sortie-updates

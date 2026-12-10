@@ -14,8 +14,6 @@ extraMetadata:
   version: "1.0.6"
 win:
   requestedExecutionLevel: asInvoker
-  signingHashAlgorithms:
-    - sha256
   target:
     - target: nsis
       arch:
